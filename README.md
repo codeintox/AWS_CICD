@@ -48,7 +48,6 @@ AWS-CI/
 ├── app.py
 ├── appspec.yml
 ├── buildspec.yml
-├── pipelineArchitecture.jpeg
 ├── requirements.txt
 ├── start_container.sh
 ├── stop_container.sh
