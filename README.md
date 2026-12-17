@@ -1,6 +1,9 @@
 #AWS_CI
 AWS CI/CD Pipeline with Docker and AWS CodeDeploy
 
+<img width="1672" height="941" alt="AWS CI_CD Docker Deployment Flow" src="https://github.com/user-attachments/assets/ca1935fb-cc54-466a-b48e-1d8d7b61614d" />
+
+
 Project Overview
 
 This project demonstrates an automated Continuous Integration and Continuous Deployment (CI/CD) pipeline using AWS services, Docker, GitHub, and Amazon EC2.
